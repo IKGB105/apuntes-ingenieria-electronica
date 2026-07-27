@@ -1,0 +1,51 @@
+# Obsidian config (machine-specific, plugins, cache)
+.obsidian/
+
+# ──────────────────────────────────────────────────────────────────────────────
+# Libros de texto de terceros (ver LIBROS_EXCLUIDOS.md para lista completa)
+# Excluidos por tamaño y derechos de autor.
+# ──────────────────────────────────────────────────────────────────────────────
+
+# 2° Semestre
+2° Semestre/Algebra Matricial/Algebra Matricial.pdf
+
+# 3° Semestre
+3° Semestre/Calculo Vectorial/Cálculo vectorial.pdf
+3° Semestre/Calculo Vectorial/Cálculo Vectorial .pdf
+3° Semestre/Electricidad y Magnetismo/Electricidad y Magnetismo.pdf
+3° Semestre/Electricidad y Magnetismo/Hans C. Ohanian,- Physics for Engineers VOL.3.pdf
+3° Semestre/Habilidades Directivas/Presentación Comunicación Efectiva Ilustrado Rosa.pdf
+
+# 4° Semestre
+4° Semestre/Aritmetica de Computadoras/PARRAGOD/Amos R. Omondi - Cryptography Arithmetic_ Algorithms and Hardware Architectures (Advances in Information Security (77), Band 77)-Springer (2020).pdf
+4° Semestre/Aritmetica de Computadoras/PARRAGOD/John_F_Wakerly_Digital_Design_Principles_and_Practices_1999,_Prentice.pdf
+4° Semestre/Aritmetica de Computadoras/PARRAGOD/Digital design principles and practices.pdf
+4° Semestre/Aritmetica de Computadoras/PARRAGOD/digital_design_and_computer_architecture_Risc-v.pdf
+4° Semestre/Aritmetica de Computadoras/PARRAGOD/DIGITAL_ELECTRONICS-by-Flyod.pdf
+4° Semestre/Ecuaciones Diferenciales/Ecuaciones Diferenciales.pdf
+# Cuaderno escaneado — excluido por exceder límite de 100MB de GitHub
+4° Semestre/Ecuaciones Diferenciales/Ecuaciones Diferenciales Cuaderno.pdf
+4° Semestre/Ecuaciones Diferenciales/Ecuaciones Diferenciales Cuaderno.7z
+4° Semestre/Etica Profesional/ética adela cortina.pdf
+4° Semestre/Etica Profesional/rachels Intro. filosofía moral.pdf
+
+# 5° Semestre
+5° Semestre/Circuitos en Correinte Alterna/978-607-8909-69-8.pdf
+5° Semestre/Circuitos en Correinte Alterna/Emilio_Soria_Olivas_Teoría_de_Circuitos_2011,_McGraw_Hill_España.pdf
+5° Semestre/Dispositivos Electronicos Basicos/Robert L. Boylestad_ Louis Nashelsky - Electrónica_ Teoría de Circuitos y Dispositivos Electrónicos (2009, Prentice Hall) - libgen.li.pdf
+5° Semestre/Dispositivos Electronicos Basicos/Dispositivos Electrónicos Básicos .pdf
+5° Semestre/Relaciones Multiculturales en la Industria/Castells-LA_SOCIEDAD_RED.pdf
+5° Semestre/Señales y Sistemas/Alan-V.-Oppenheim-Alan-S.-Willsky-with-S.-Hamid-Signals-and-Systems-Prentice-Hall-1996.pdf
+5° Semestre/Sistemas Embebidos/rm0390-stm32f446xx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf
+5° Semestre/Teoria Electromagnetica/Matthew_N_O_Sadiku_Elements_of_Electromagnetics_2000,_Oxford_University.pdf
+5° Semestre/Teoria Electromagnetica/Matthew N. O. Sadiku - Elementos de Electromagnetismo (0) - libgen.li.pdf
+5° Semestre/Teoria Electromagnetica/ilide.info-solucionario-elementos-de-electromagnetismo-3ra-ed-sadiku-pr_2a78d7360c29ad4de757c0f76800e3cf.pdf
+5° Semestre/Teoria Electromagnetica/Teoría Electromagnética .pdf
+
+# 6° Semestre
+6° Semestre/Diseño de Amplificadores Operacionales/Adel_S_Sedra_Circuitos_microelectrónicos_4a_edición_Con_CD_ROM_incluido.pdf
+6° Semestre/Redes con LInux/Libros/Computer Networks - A Tanenbaum - 5th edition.pdf
+6° Semestre/Teoria de Control/CONTROL-SYSTEM-REFERENCE-BOOK-2.pdf
+
+# Idiomas
+Idiomas/Aleman/LIBRO ALEMAN A1.pdf

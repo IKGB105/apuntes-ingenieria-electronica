@@ -1,0 +1,5 @@
+# This directory is a Syncthing folder marker.
+# Do not delete.
+
+folderID: jcuxf-khe2w
+created: 2024-08-26T17:36:54-06:00

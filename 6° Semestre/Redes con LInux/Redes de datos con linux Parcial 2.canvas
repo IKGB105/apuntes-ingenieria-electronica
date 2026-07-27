@@ -1,0 +1,31 @@
+{
+	"nodes":[
+		{"id":"37406ef8849b2157","x":-269,"y":-243,"width":250,"height":60,"type":"text","text":"File System"},
+		{"id":"115bd81155db2230","x":780,"y":-386,"width":415,"height":53,"type":"text","text":"Linux es sensible a mayusculas y minusculas "},
+		{"id":"02798741aeac56c5","x":-236,"y":-140,"width":187,"height":220,"type":"text","text":"- ext2 \n- Fat \n- NTFS \n- ext3"},
+		{"id":"83d26b7739cd824b","x":-227,"y":120,"width":169,"height":60,"type":"text","text":"/ → Root"},
+		{"id":"e60b3474f7ee7123","x":-212,"y":220,"width":140,"height":262,"type":"text","text":"/etc \n/home \n/sbin \n/bin \n/dev"},
+		{"id":"dd64c1ebdc12ba50","x":264,"y":-108,"width":527,"height":60,"type":"text","text":"command | opc | arg1 arg2 arg n"},
+		{"id":"3a5f06876e88bf32","x":402,"y":-243,"width":250,"height":60,"type":"text","text":"Comandos"},
+		{"id":"8cf56ac1beae830c","x":469,"y":20,"width":116,"height":60,"type":"text","text":"pwd "},
+		{"id":"20fe733e97f7b95a","x":120,"y":120,"width":250,"height":60,"type":"text","text":"Listar archivos"},
+		{"id":"9ea8d59edb588c42","x":204,"y":21,"width":81,"height":59,"type":"text","text":"ls "},
+		{"id":"5b0d68ea877553ef","x":427,"y":120,"width":201,"height":60,"type":"text","text":"ruta actual"},
+		{"id":"e4887db06aac0051","x":771,"y":17,"width":98,"height":67,"type":"text","text":"cd"},
+		{"id":"2a6110c9b29f3186","type":"text","text":"change dir","x":720,"y":116,"width":201,"height":60},
+		{"id":"4b2cabac03244865","x":695,"y":220,"width":250,"height":60,"type":"text","text":"cd ~ ← home"}
+	],
+	"edges":[
+		{"id":"37529963d29797c7","fromNode":"37406ef8849b2157","fromSide":"bottom","toNode":"02798741aeac56c5","toSide":"top"},
+		{"id":"71b68d33fe179bb9","fromNode":"9ea8d59edb588c42","fromSide":"bottom","toNode":"20fe733e97f7b95a","toSide":"top"},
+		{"id":"1fcc4876afe323be","fromNode":"3a5f06876e88bf32","fromSide":"bottom","toNode":"dd64c1ebdc12ba50","toSide":"top"},
+		{"id":"359e55f0e72eaf88","fromNode":"dd64c1ebdc12ba50","fromSide":"bottom","toNode":"9ea8d59edb588c42","toSide":"top"},
+		{"id":"51342a0a9f13d1fe","fromNode":"02798741aeac56c5","fromSide":"bottom","toNode":"83d26b7739cd824b","toSide":"top"},
+		{"id":"847907875aac8f1c","fromNode":"83d26b7739cd824b","fromSide":"bottom","toNode":"e60b3474f7ee7123","toSide":"top"},
+		{"id":"c76f2b0236fe355e","fromNode":"dd64c1ebdc12ba50","fromSide":"bottom","toNode":"8cf56ac1beae830c","toSide":"top"},
+		{"id":"8fe329b582fb8c1d","fromNode":"dd64c1ebdc12ba50","fromSide":"bottom","toNode":"e4887db06aac0051","toSide":"top"},
+		{"id":"ecf1c78fba03516a","fromNode":"8cf56ac1beae830c","fromSide":"bottom","toNode":"5b0d68ea877553ef","toSide":"top"},
+		{"id":"f1e6962c9fbe8754","fromNode":"e4887db06aac0051","fromSide":"bottom","toNode":"2a6110c9b29f3186","toSide":"top"},
+		{"id":"50ba2679549851a8","fromNode":"2a6110c9b29f3186","fromSide":"bottom","toNode":"4b2cabac03244865","toSide":"top"}
+	]
+}
