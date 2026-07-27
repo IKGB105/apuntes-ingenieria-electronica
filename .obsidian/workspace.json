@@ -1,0 +1,266 @@
+{
+  "main": {
+    "id": "cac458a065e36f4b",
+    "type": "split",
+    "children": [
+      {
+        "id": "1fd530655e9bca35",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6ed88895f9682f85",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "3° Semestre/Calculo Vectorial/4.3 Teorema de cambio de variable.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "4.3 Teorema de cambio de variable"
+            }
+          },
+          {
+            "id": "75929c5e7a2d0d27",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "3° Semestre/Calculo Vectorial/Cálculo vectorial.pdf",
+                "page": 425,
+                "left": -495,
+                "top": 798,
+                "zoom": 0.48060709583586103
+              },
+              "icon": "lucide-file-text",
+              "title": "Cálculo vectorial"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "cdc8b3ab73a9677b",
+    "type": "split",
+    "children": [
+      {
+        "id": "118c56e256895c8a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7eac0a5f23139a96",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "byCreatedTimeReverse"
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "e65c9716eb612210",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#FORMULA",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "4e750ed232b57891",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          },
+          {
+            "id": "76de065603cd1f21",
+            "type": "leaf",
+            "state": {
+              "type": "recent-files",
+              "state": {},
+              "icon": "clock",
+              "title": "Recent Files"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 250,
+    "collapsed": true
+  },
+  "right": {
+    "id": "9c09373951d44ee9",
+    "type": "split",
+    "children": [
+      {
+        "id": "ca5a3130f1e6e5f1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c81f077b4eb16c6c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Fisica/Electricidad y Magnetismo/Corriente Y Resistencia.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes de Corriente Y Resistencia"
+            }
+          },
+          {
+            "id": "69520fa8174941fd",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Estadistica Descriptiva/Variables aleatorias discretas.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes de Variables aleatorias discretas"
+            }
+          },
+          {
+            "id": "82feb167f3724827",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "8ad2f278b61f0590",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "3° Semestre/Calculo Vectorial/Cálculo vectorial.pdf"
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de Cálculo vectorial"
+            }
+          },
+          {
+            "id": "96d601f93ff8aec0",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "spreadsheet",
+              "title": "Advanced Tables"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 286.5,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "graph:Abrir vista gráfica": false,
+      "obsidian-kanban:Create new board": false,
+      "switcher:Abrir selector rápido": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "templater-obsidian:Templater": false,
+      "obsidian-advanced-slides:Show Slide Preview": false,
+      "pdf-plus:PDF++: Toggle auto-copy": false,
+      "pdf-plus:PDF++: Toggle auto-focus": false,
+      "pdf-plus:PDF++: Toggle auto-paste": false,
+      "find-orphaned-images:Find Orphaned Images": false,
+      "obsidian-excalidraw-plugin:Create new drawing": false
+    }
+  },
+  "active": "75929c5e7a2d0d27",
+  "lastOpenFiles": [
+    "3° Semestre/Calculo Vectorial/4.3 Teorema de cambio de variable.md",
+    "3° Semestre/Calculo Vectorial/Cálculo vectorial.pdf",
+    "3° Semestre/Calculo Vectorial/4.1 Integrales dobles e iteradas.md",
+    "3° Semestre/Calculo Vectorial/4.2 Integrales Triples.md",
+    "3° Semestre/Estadistica Descriptiva/Distribuciones para variables continuas.md",
+    "3° Semestre/Electricidad y Magnetismo/Formulas.md",
+    "3° Semestre/Electricidad y Magnetismo/Unidad 3 - Magnetismo.md",
+    "3° Semestre/Electricidad y Magnetismo/Hans C. Ohanian,- Physics for Engineers VOL.3.pdf",
+    "3° Semestre/Estadistica Descriptiva/Formulario UAA.pdf",
+    "3° Semestre/Electricidad y Magnetismo/Corriente Y Resistencia.md",
+    "Unidad- 3 Magnetismo.pdf",
+    "Imagenes/Pasted image 20241122223730.png",
+    "Imagenes/Pasted image 20241122223710.png",
+    "UnidadMagnetismo.md",
+    "Imagenes/Pasted image 20241122223331.png",
+    "Imagenes/Pasted image 20241122223256.png",
+    "Imagenes/Pasted image 20241122223233.png",
+    "Imagenes/Pasted image 20241122223149.png",
+    "Imagenes/Pasted image 20241122223116.png",
+    "Imagenes/Pasted image 20241122223030.png",
+    "Matematicas/Formularios/Formulario Departamento Matemáticas.pdf",
+    "3° Semestre/Arquitectura de Computadoras/Notas/1v2 Procesador_RISC.pdf",
+    "3° Semestre/Sistemas Digitales Secuenciales/Tarea - Unidad I.pdf",
+    "3° Semestre/Estadistica Descriptiva/Notas/Variables aleatorias discretas.md",
+    "3° Semestre/Estadistica Descriptiva/Notas/Puntos clave para estudiar.md",
+    "home/tostada105/Games/Obsidian/Estudios/Imagenes/Pasted image 20241122221355.png",
+    "home/tostada105/Games/Obsidian/Estudios/Imagenes/Pasted image 20241122221247.png",
+    "3° Semestre/Estadistica Descriptiva/Notas/Estadistica Descriptiva.md",
+    "3° Semestre/Estadistica Descriptiva/Notas/Teorema de Bayes ejemplo 1.md",
+    "3° Semestre/Estadistica Descriptiva/Notas/Ejercicio 2.md",
+    "3° Semestre/Calculo Vectorial/3.8 Extremos de funciones 17-10-24.md",
+    "3° Semestre/Estadistica Descriptiva/Tabla_de_probabilidades_acumuladas_de_la_normal_estandar.pdf",
+    "3° Semestre/Calculo Vectorial/3.7 El vector gradiente.md",
+    "3° Semestre/Calculo Vectorial/Regla de la cadena (Caso 2) 08-10.md",
+    "3° Semestre/Calculo Vectorial/3.3 PLANO TANGENTE.md",
+    "3° Semestre/Calculo Vectorial/3.6 Derivada direccional 10-10-24.md",
+    "3° Semestre/Calculo Vectorial/Ejercicios 07-10-2024.md",
+    "3° Semestre/Calculo Vectorial/10-4 III.5 Regla de la cadena.md",
+    "3° Semestre/Calculo Vectorial/II Limites de funciones de dos variables 9-9-24.md",
+    "3° Semestre/Calculo Vectorial/UNIDAD IV . Calculo Vectorial Integral.md",
+    "3° Semestre/Calculo Vectorial/10-3 III.4 Diferenciacion Total.md",
+    "3° Semestre/Calculo Vectorial/Derivadas de orden Superior.md",
+    "3° Semestre/Estadistica Descriptiva/Distribuciones para variables continuas 1.md",
+    "home/tostada105/Games/Obsidian/Estudios/Imagenes",
+    "home/tostada105/Games/Obsidian/Estudios",
+    "3° Semestre/Habilidades Directivas/Toma de Decisiones.canvas",
+    "Sin título.canvas",
+    "Cosas Pendientes.canvas",
+    "Arquitectura de Computadoras/Practica de Ray 1.canvas",
+    "3° Semestre/Arquitectura de Computadoras/Notas/CPU.canvas",
+    "Habilidades Directivas/Mapa mental Liderazgo.canvas"
+  ]
+}

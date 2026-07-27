@@ -1,5 +1,5 @@
-# Obsidian config (machine-specific, plugins, cache)
-.obsidian/
+# Obsidian — plugins son binarios de terceros (51MB), Obsidian los reinstala automáticamente
+.obsidian/plugins/
 
 # ──────────────────────────────────────────────────────────────────────────────
 # Libros de texto de terceros (ver LIBROS_EXCLUIDOS.md para lista completa)
@@ -23,7 +23,7 @@
 4° Semestre/Aritmetica de Computadoras/PARRAGOD/digital_design_and_computer_architecture_Risc-v.pdf
 4° Semestre/Aritmetica de Computadoras/PARRAGOD/DIGITAL_ELECTRONICS-by-Flyod.pdf
 4° Semestre/Ecuaciones Diferenciales/Ecuaciones Diferenciales.pdf
-# Cuaderno escaneado — excluido por exceder límite de 100MB de GitHub
+# Cuaderno escaneado original — partido en 2 partes (Parte 1/2 sí están incluidas)
 4° Semestre/Ecuaciones Diferenciales/Ecuaciones Diferenciales Cuaderno.pdf
 4° Semestre/Ecuaciones Diferenciales/Ecuaciones Diferenciales Cuaderno.7z
 4° Semestre/Etica Profesional/ética adela cortina.pdf

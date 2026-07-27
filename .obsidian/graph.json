@@ -1,0 +1,93 @@
+{
+  "collapse-filter": false,
+  "search": ".png",
+  "showTags": false,
+  "showAttachments": true,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": true,
+  "colorGroups": [
+    {
+      "query": "path:\"Arquitectura de Computadoras\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 16749824
+      }
+    },
+    {
+      "query": "path:\"Habilidades Directivas\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 13240292
+      }
+    },
+    {
+      "query": "path:Cosas Pendientes",
+      "color": {
+        "a": 1,
+        "rgb": 11392604
+      }
+    },
+    {
+      "query": "path:\"Sistemas Digitales Secuenciales\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 1966335
+      }
+    },
+    {
+      "query": "path:\"Estadistica Descriptiva\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 1554970
+      }
+    },
+    {
+      "query": "path:Matematicas  ",
+      "color": {
+        "a": 1,
+        "rgb": 14075146
+      }
+    },
+    {
+      "query": "tag:#Integrales  ",
+      "color": {
+        "a": 1,
+        "rgb": 10495783
+      }
+    },
+    {
+      "query": "path:Imagenes ",
+      "color": {
+        "a": 1,
+        "rgb": 8882055
+      }
+    },
+    {
+      "query": "path:Pendientes/SCAN  ",
+      "color": {
+        "a": 1,
+        "rgb": 14048429
+      }
+    },
+    {
+      "query": "path:Fisica  ",
+      "color": {
+        "a": 1,
+        "rgb": 12001055
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": true,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.518713248970312,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 112,
+  "scale": 0.35767399153193496,
+  "close": false
+}
