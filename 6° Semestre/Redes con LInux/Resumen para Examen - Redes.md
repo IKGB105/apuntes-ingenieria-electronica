@@ -433,9 +433,22 @@ blkid               # Ver UUID y tipo de cada partición
 > ⚠️ **Importante**: La topología lógica puede diferir de la física.  
 > Ej: lo que parece una estrella puede funcionar como un anillo o un bus.
 
+![[Redes con Linux LAN Topologias-20260829004131.png]]
+
 #### Cableado Estructurado
 - Con independencia de la topología, tiende a una distribución en **árbol**
 - A cada puesto de trabajo llega un cable con su conector
+
+#### Ventajas y Desventajas por Topología
+
+| Topología | Ventajas | Desventajas |
+|-----------|----------|-------------|
+| **Bus** | Cableado mínimo (barato), fácil de extender añadiendo estaciones | Un corte en el cable principal afecta a toda la red; un único dominio de colisión; difícil de localizar fallos |
+| **Anillo** | Reparto equitativo del medio (cada estación tiene su turno); sin colisiones (token passing) | Fallo de una estación o repetidor puede romper el anillo completo (mitigable con anillo doble o bypass); latencia crece con el nº de estaciones |
+| **Estrella** | Fallo de un enlace o estación no afecta al resto; fácil de gestionar y ampliar; fácil localización de fallos | Depende totalmente del nodo central (hub/switch): si falla, cae toda la red; más cableado que el bus |
+| **Árbol** | Combina la simplicidad del bus con la escalabilidad jerárquica; permite segmentar tráfico por ramas | Si falla un nodo/enlace troncal, se pierden todas las ramas que dependen de él; más complejo de cablear que una estrella simple |
+
+> 💡 En la práctica, **red directa** (punto a punto, ej. anillo, estrella) vs **red indirecta/de difusión** (medio compartido, ej. bus, árbol) determina si se necesita control de acceso al medio (difusión) o no (punto a punto).
 
 ---
 
@@ -502,11 +515,18 @@ blkid               # Ver UUID y tipo de cada partición
 
 #### Métodos de Control de Acceso
 
+Todas las LAN/MAN deben resolver **dónde** y **cómo** se controla el acceso al medio compartido:
+
+- **Dónde**: control **centralizado** (una estación decide) vs **distribuido** (cada estación decide)
+- **Cómo**: depende de la topología; puede ser **síncrono** o **asíncrono**
+
 | Método | Descripción |
 |--------|-------------|
 | **Competición/Contienda** | Las estaciones compiten por el medio (CSMA/CD) |
 | **Reserva** | Se reserva tiempo para transmitir |
-| **Paso de testigo (Token)** | Solo transmite quien tiene el testigo |
+| **Rotación circular / Paso de testigo (Token)** | Solo transmite quien tiene el testigo |
+
+> 📚 El temario se centra en las topologías de **bus** (competición) y **anillo** (paso de testigo).
 
 ---
 
@@ -544,6 +564,9 @@ blkid               # Ver UUID y tipo de cada partición
 ```
 | Preámbulo (7) | IFD (1) | Dst (6) | Src (6) | Tipo/Long (2) | Datos (46-1500) | CRC (4) |
 ```
+
+![[Redes con Linux LAN Trama Ethernet-20260829004132.png]]
+
 - Total: **64 a 1518 bytes**
 - Datos mínimos: **46 bytes** (se rellena con padding si es necesario)
 - Campo **Tipo/Longitud**:
@@ -581,6 +604,12 @@ blkid               # Ver UUID y tipo de cada partición
 | 100BaseT | 100 Mbps | 100 m | 500 m | 500 m | 20000 m |
 | 1000BaseT | 1000 Mbps | 25 m | 25 m | 500 m | 2000 m |
 
+#### Gigabit Ethernet (802.3z) — Detalles
+- Medios físicos: fibra óptica, STP, UTP categoría 5 (4 pares)
+- Distancia máxima: entre **500 m y 2.5 km** (según el medio)
+- Sigue usando **CSMA/CD** como método de acceso
+- **Uso principal**: interconectar conmutadores (switches) de redes Fast Ethernet, más que conectar estaciones finales directamente
+
 ---
 
 ### 4.4 Control de Acceso en Anillos (Token Passing)
@@ -604,6 +633,8 @@ blkid               # Ver UUID y tipo de cada partición
 4. Añade los campos de la trama y la envía
 5. La trama da la **vuelta al anillo** y es copiada por el destino
 6. La estación **emisora retira** la trama y emite un nuevo testigo
+
+![[Redes con Linux LAN Token Passing-20260829004133.png]]
 
 > ⚠️ Una estación solo puede retener el testigo por un **tiempo limitado**
 
